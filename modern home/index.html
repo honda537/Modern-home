@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MODERN HOME | ديكورات منزلية</title>
+
+  <meta name="description" content="MODERN HOME - ديكورات ومكرميات ولمسات يدوية مميزة لمنزلك.">
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      background: #f8f5ef;
+
+      color: #40352c;
+
+      line-height: 1.7;
+
+    }
+
+    header {
+
+      background: #fffdf9;
+
+      padding: 20px 7%;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      flex-wrap: wrap;
+
+      gap: 15px;
+
+      border-bottom: 1px solid #e8dfd3;
+
+    }
+
+    .logo {
+
+      font-size: 27px;
+
+      font-weight: bold;
+
+      letter-spacing: 2px;
+
+      color: #75563e;
+
+    }
+
+    nav {
+
+      display: flex;
+
+      gap: 22px;
+
+      flex-wrap: wrap;
+
+    }
+
+    nav a {
+
+      text-decoration: none;
+
+      color: #594635;
+
+    }
+
+    .hero {
+
+      min-height: 420px;
+
+      padding: 80px 20px;
+
+      text-align: center;
+
+      background: linear-gradient(135deg, #e9ddcd, #f8f3eb);
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: center;
+
+      align-items: center;
+
+    }
+
+    .hero h1 {
+
+      font-size: clamp(38px, 6vw, 60px);
+
+      color: #60452f;
+
+      letter-spacing: 3px;
+
+    }
+
+    .hero p {
+
+      font-size: 18px;
+
+      color: #705d4c;
+
+      margin: 15px 0 25px;
+
+    }
+
+    .main-btn {
+
+      display: inline-block;
+
+      background: #795b42;
+
+      color: white;
+
+      padding: 12px 30px;
+
+      border-radius: 30px;
+
+      text-decoration: none;
+
+      transition: .3s;
+
+    }
+
+    .main-btn:hover,
+
+    .order-btn:hover {
+
+      background: #4f3928;
+
+    }
+
+    .section {
+
+      padding: 65px 7%;
+
+    }
+
+    .section-title {
+
+      text-align: center;
+
+      font-size: 32px;
+
+      color: #684c35;
+
+      margin-bottom: 10px;
+
+    }
+
+    .section-desc {
+
+      text-align: center;
+
+      color: #8b7866;
+
+      margin-bottom: 35px;
+
+    }
+
+    .products {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+      gap: 25px;
+
+    }
+
+    .product {
+
+      background: #fffdf9;
+
+      border-radius: 13px;
+
+      overflow: hidden;
+
+      border: 1px solid #eee5d9;
+
+      transition: .3s;
+
+      display: flex;
+
+      flex-direction: column;
+
+    }
+
+    .product:hover {
+
+      transform: translateY(-5px);
+
+      box-shadow: 0 8px 25px #00000012;
+
+    }
+
+    .product img {
+
+      width: 100%;
+
+      height: 260px;
+
+      object-fit: cover;
+
+      display: block;
+
+    }
+
+    .product-info {
+
+      padding: 20px;
+
+      text-align: center;
+
+      flex: 1;
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+    }
+
+    .product h3 {
+
+      color: #624832;
+
+      font-size: 19px;
+
+      margin-bottom: 8px;
+
+    }
+
+    .product p {
+
+      color: #887765;
+
+      font-size: 14px;
+
+      margin-bottom: 10px;
+
+    }
+
+    .price {
+
+      color: #795b42;
+
+      font-weight: bold;
+
+      font-size: 19px;
+
+      margin: 8px 0 15px;
+
+    }
+
+    .order-btn {
+
+      border: none;
+
+      background: #795b42;
+
+      color: white;
+
+      padding: 10px 22px;
+
+      border-radius: 25px;
+
+      cursor: pointer;
+
+      font-size: 15px;
+
+      margin-top: auto;
+
+    }
+
+    .about {
+
+      background: #eee6da;
+
+      text-align: center;
+
+    }
+
+    .about p {
+
+      max-width: 650px;
+
+      margin: 15px auto 0;
+
+      color: #705d4c;
+
+    }
+
+    .contact {
+
+      text-align: center;
+
+    }
+
+    footer {
+
+      background: #604832;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 22px;
+
+      font-size: 14px;
+
+    }
+
+    @media (max-width: 600px) {
+
+      header {
+
+        justify-content: center;
+
+        text-align: center;
+
+      }
+
+      nav {
+
+        justify-content: center;
+
+      }
+
+      .section {
+
+        padding: 45px 5%;
+
+      }
+
+      .hero {
+
+        min-height: 350px;
+
+      }
+
+      .product img {
+
+        height: 240px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">MODERN HOME</div>
+
+    <nav>
+
+      <a href="#home">الرئيسية</a>
+
+      <a href="#products">منتجاتنا</a>
+
+      <a href="#about">من نحن</a>
+
+      <a href="#contact">تواصل معنا</a>
+
+    </nav>
+
+  </header>
+
+  <section class="hero" id="home">
+
+    <h1>MODERN HOME</h1>
+
+    <p>لمسات يدوية مميزة تضيف الدفء والجمال إلى منزلك</p>
+
+    <a href="#products" class="main-btn">اكتشف منتجاتنا</a>
+
+  </section>
+
+  <section class="section" id="products">
+
+    <h2 class="section-title">منتجاتنا</h2>
+
+    <p class="section-desc">اختار القطعة اللي تكمل جمال بيتك</p>
+
+    <div class="products">
+
+      <div class="product">
+
+        <img src="images/mirror-1.jpeg" alt="جدارية بمراية ورف">
+
+        <div class="product-info">
+
+          <h3>جدارية بمراية ورف</h3>
+
+          <p>مقاس 120 × 100 سم</p>
+
+          <div class="price">1900 جنيه</div>
+
+          <button class="order-btn" onclick="order('جدارية بمراية ورف - التصميم الأول')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/mirror-2.jpeg" alt="جدارية بمراية ورف">
+
+        <div class="product-info">
+
+          <h3>جدارية بمراية ورف - تصميم آخر</h3>
+
+          <p>مقاس 120 × 100 سم</p>
+
+          <div class="price">1900 جنيه</div>
+
+          <button class="order-btn" onclick="order('جدارية بمراية ورف - التصميم الثاني')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/tablecloth-1.jpeg" alt="مفرش - التصميم الأول">
+
+        <div class="product-info">
+
+          <h3>مفرش - التصميم الأول</h3>
+
+          <div class="price">للاستفسار عن السعر</div>
+
+          <button class="order-btn" onclick="order('مفرش - التصميم الأول')">استفسر الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/tablecloth-2.jpeg" alt="مفرش - التصميم الثاني">
+
+        <div class="product-info">
+
+          <h3>مفرش - التصميم الثاني</h3>
+
+          <div class="price">للاستفسار عن السعر</div>
+
+          <button class="order-btn" onclick="order('مفرش - التصميم الثاني')">استفسر الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/ramdan-set.jpeg" alt="سيت رمضان">
+
+        <div class="product-info">
+
+          <h3>سيت رمضان</h3>
+
+          <p>مجموعة ديكورات رمضانية</p>
+
+          <div class="price">750 جنيه</div>
+
+          <button class="order-btn" onclick="order('سيت رمضان')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/lamp-macrame-set.jpeg" alt="سيت لمبادير ومكرمية">
+
+        <div class="product-info">
+
+          <h3>سيت لمبادير ومكرمية</h3>
+
+          <div class="price">3500 جنيه</div>
+
+          <button class="order-btn" onclick="order('سيت لمبادير ومكرمية')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/hanging-lamp.jpeg" alt="لمبادير معلق">
+
+        <div class="product-info">
+
+          <h3>لمبادير معلق</h3>
+
+          <div class="price">500 جنيه</div>
+
+          <button class="order-btn" onclick="order('لمبادير معلق')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/lamp.jpeg" alt="لمبادير">
+
+        <div class="product-info">
+
+          <h3>لمبادير</h3>
+
+          <div class="price">1600 جنيه</div>
+
+          <button class="order-btn" onclick="order('لمبادير')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/crescent-seat.jpeg" alt="هلال بمقعد">
+
+        <div class="product-info">
+
+          <h3>هلال بمقعد</h3>
+
+          <div class="price">250 جنيه</div>
+
+          <button class="order-btn" onclick="order('هلال بمقعد')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/star-seat.jpeg" alt="نجمة بمقعد">
+
+        <div class="product-info">
+
+          <h3>نجمة بمقعد</h3>
+
+          <div class="price">250 جنيه</div>
+
+          <button class="order-btn" onclick="order('نجمة بمقعد')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/cusson-macrame-set.jpeg" alt="جدارية مع 2 كوشن">
+
+        <div class="product-info">
+
+          <h3>جدارية مع 2 كوشن</h3>
+
+          <p>مقاس متر - لون الخيط حسب الطلب</p>
+
+          <div class="price">1800 جنيه</div>
+
+          <button class="order-btn" onclick="order('جدارية مقاس متر مع 2 كوشن')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/curtain-1.jpeg" alt="ستارة مكرمية ملكية">
+
+        <div class="product-info">
+
+          <h3>ستارة مكرمية ملكية</h3>
+
+          <p>مقاس 1 × 2 متر</p>
+
+          <div class="price">1900 جنيه</div>
+
+          <button class="order-btn" onclick="order('ستارة مكرمية ملكية')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/curtain-2.jpeg" alt="ستارة خيوط قابلة للغسيل">
+
+        <div class="product-info">
+
+          <h3>ستارة خيوط قابلة للغسيل</h3>
+
+          <p>مقاس 1 × 2 متر - التصميم الأول</p>
+
+          <div class="price">1400 جنيه</div>
+
+          <button class="order-btn" onclick="order('ستارة خيوط قابلة للغسيل - التصميم الأول')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/curtain-3.jpeg" alt="ستارة خيوط قابلة للغسيل">
+
+        <div class="product-info">
+
+          <h3>ستارة خيوط قابلة للغسيل</h3>
+
+          <p>مقاس 1 × 2 متر - التصميم الثاني</p>
+
+          <div class="price">1400 جنيه</div>
+
+          <button class="order-btn" onclick="order('ستارة خيوط قابلة للغسيل - التصميم الثاني')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/cusson.jpeg" alt="كوشن">
+
+        <div class="product-info">
+
+          <h3>كوشن</h3>
+
+          <p>ألوان مختلفة</p>
+
+          <div class="price">250 جنيه للقطعة</div>
+
+          <button class="order-btn" onclick="order('كوشن - برجاء تحديد اللون')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/dream-catcer.jpeg" alt="دريم كاتشر مكرمية">
+
+        <div class="product-info">
+
+          <h3>دريم كاتشر مكرمية</h3>
+
+          <div class="price">500 جنيه</div>
+
+          <button class="order-btn" onclick="order('دريم كاتشر مكرمية')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/lantern-1.jpeg" alt="فانوس رمضان - الشكل الأول">
+
+        <div class="product-info">
+
+          <h3>فانوس رمضان - الشكل الأول</h3>
+
+          <p>مقاس متر</p>
+
+          <div class="price">1000 جنيه</div>
+
+          <button class="order-btn" onclick="order('فانوس رمضان - الشكل الأول')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/lantern-2.jpeg" alt="فانوس رمضان - الشكل الثاني">
+
+        <div class="product-info">
+
+          <h3>فانوس رمضان - الشكل الثاني</h3>
+
+          <p>مقاس متر</p>
+
+          <div class="price">1000 جنيه</div>
+
+          <button class="order-btn" onclick="order('فانوس رمضان - الشكل الثاني')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+      <div class="product">
+
+        <img src="images/lantern-3.jpeg" alt="فانوس رمضان - الشكل الثالث">
+
+        <div class="product-info">
+
+          <h3>فانوس رمضان - الشكل الثالث</h3>
+
+          <p>مقاس متر</p>
+
+          <div class="price">1000 جنيه</div>
+
+          <button class="order-btn" onclick="order('فانوس رمضان - الشكل الثالث')">اطلب الآن</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="section about" id="about">
+
+    <h2 class="section-title">من نحن</h2>
+
+    <p>
+
+      MODERN HOME هو عالم من الديكورات والقطع اليدوية المميزة،
+
+      نهتم بالتفاصيل لنضيف لمسة من الجمال والدفء لكل بيت.
+
+    </p>
+
+  </section>
+
+  <section class="section contact" id="contact">
+
+    <h2 class="section-title">تواصل معنا</h2>
+
+    <p class="section-desc">للطلب والاستفسار تواصل معنا عبر واتساب</p>
+
+    <a class="main-btn" href="https://wa.me/201104755891" target="_blank">
+
+      تواصل عبر واتساب
+
+    </a>
+
+  </section>
+
+  <footer>
+
+    © 2026 MODERN HOME - جميع الحقوق محفوظة
+
+  </footer>
+
+  <script>
+
+    function order(product) {
+
+      const phone = "201104755891";
+
+      const message = "مرحباً، أريد الاستفسار عن: " + product;
+
+      const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+
+      window.open(url, "_blank");
+
+    }
+
+  </script>
+
+</body>
+
+</html>
